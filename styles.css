@@ -1,0 +1,87 @@
+.footer-P1{
+    left: 32px;
+    position: absolute;
+    top: 20px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.footer-P2{
+    left: 32px;
+    position: absolute;
+    top: 90px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: bolder;
+    
+}
+.footer-P3{
+    left: 32px;
+    position: absolute;
+    top: 115px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: bolder;
+    
+}
+.footer-P4{
+    left: 32px;
+    position: absolute;
+    top: 190px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+#numbers{
+    left: 52px;
+    position: absolute;
+    top: 217px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+#mail{
+    left: 52px;
+    position: absolute;
+    top: 240px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+
+#hr{
+    left: 77px;
+    width: 47%;
+    height: 1px;
+    background: white;
+    position: absolute;
+    top: 287px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    
+    
+}
+#copy{
+    text-align: center;
+    
+    
+    position:absolute;
+    left: 80px;
+    bottom: 11px;
+    color: white;
+    opacity: 4;
+    font-size: 14px;
+    
+    
+}

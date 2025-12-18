@@ -1,0 +1,102 @@
+
+@media (min-width: 168px) {
+        #one{
+                background: green;
+        }
+        #FOOTER{
+                position: absolute;
+                bottom: 0px;
+                height: 476px;
+                width: 100%;
+                left: 0px;
+                font-weight: 100;
+                font-family: sans-serif;
+                background: black;
+                color: whitesmoke;
+        }
+}
+@media (max-width: 320px) {
+        #one{
+                background: yellow;
+
+
+        }
+        #FOOTER{
+                position: absolute;
+                bottom: 0px;
+                height: 476px;
+                width: 100%;
+                left: 0px;
+                font-weight: 100;
+                font-family: sans-serif;
+                background: black;
+                color: whitesmoke;
+        }
+        .svg{
+                fill: whitesmoke;
+                width: 20px;
+                height:20px;
+                float: right;
+                right: 44px;
+                top: 173px;
+                position: absolute;
+        }
+        .svg2{
+                fill: whitesmoke;
+                width: 20px;
+                height: 20px;
+                float: right;
+                right: 74px;
+                top: 173px;
+                position: absolute;
+        }
+          .svg3{
+                fill: whitesmoke;
+                width: 20px;
+                height: 20px;
+                float: right;
+                right: 14px;
+                top: 173px;
+                position: absolute;
+        }
+        .svg4{
+                fill: whitesmoke;
+                width: 16px;
+                height: 16px;
+                 left: 22px;
+    position: absolute;
+    top: 230px;
+    color: white;
+    opacity: 4;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: sans-serif;
+                
+                position: absolute;
+        }
+        .svg5{
+                fill: whitesmoke;
+                width: 16px;
+                height: 16px;
+                 left: 22px;
+    position: absolute;
+    top: 250px;
+    color: white;
+    opacity: 4;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: sans-serif;
+                
+                position: absolute;
+        }
+}
+@media (min-width: 508px) {
+        #one{
+                background: black;
+        }
+}
+@media (min-width: 1123px) {
+        #one{
+                background: purple;
+        }
+}
