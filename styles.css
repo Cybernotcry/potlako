@@ -75,7 +75,9 @@
 #copy{
     text-align: center;
     
-    
+    Width:100vw;
+Justify-items:center;
+
     position:absolute;
     left: 80px;
     bottom: 11px;
